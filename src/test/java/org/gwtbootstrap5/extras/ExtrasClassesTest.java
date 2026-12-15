@@ -50,7 +50,7 @@ import com.google.gwt.dom.client.Style;
 public class ExtrasClassesTest {
 
     private static final String[] CORE_CSS = {
-        "/org/gwtbootstrap5/client/resource/css/bootstrap-5.3.8.min.cache.css",
+        "/org/gwtbootstrap5/client/resource/css/bootstrap-5.3.9.min.cache.css",
         "/org/gwtbootstrap5/client/resource/css/bootstrap-icons-1.13.1.min.cache.css"
     };
 
